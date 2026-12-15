@@ -10,8 +10,8 @@
     "file": "PowerShell-7.6.6-win-x64.zip"
   },
   "node": {
-    "url": "https://nodejs.org/dist/v24.16.0/node-v24.16.0-win-x64.zip",
-    "sha256": "edaca9bd58ec8e92037dac4e877d52f6b8f430b81c18b57e264b4e2fb111cd56",
-    "file": "node-v24.16.0-win-x64.zip"
+    "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+    "sha256": "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc",
+    "file": "node-v24.24.0-win-x64.zip"
   }
 }
