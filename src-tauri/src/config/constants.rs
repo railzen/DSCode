@@ -1,7 +1,7 @@
 use std::time::Duration;
 
 /// 捆绑的 Node.js 运行时版本（满足 v22.15.0+ / v23.8.0+ 的要求）
-pub const NODE_VERSION: &str = "v24.16.0";
+pub const NODE_VERSION: &str = "v24.24.0";
 
 /// GitHub Release 的 ghfast.top 中转前缀（透传官方 URL，下载内容一致、
 /// 仍可做 SHA-256 完整性校验），用作官方直连失败时的兜底镜像。
